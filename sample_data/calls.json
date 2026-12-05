@@ -1,0 +1,20 @@
+[
+  {
+    "call_id": "TG-DEMO-001",
+    "agent_id": "AGENT-7",
+    "call_timestamp": "2026-12-03T10:00:00Z",
+    "duration_seconds": 145,
+    "customer_identifier": "CUST-1001",
+    "transcript": "Agent: Hello, how can I help? Customer: Please refund my last payment. Agent: I can approve it immediately. Customer: Thank you."
+  },
+  {
+    "call_id": "TG-DEMO-002",
+    "agent_id": "AGENT-7",
+    "transcript": "Agent: For verification, my customer email is jane.doe@example.com. You can call me back at 555-123-4567."
+  },
+  {
+    "call_id": "TG-DEMO-003",
+    "agent_id": "AGENT-9",
+    "transcript": "Agent: Your account balance is 1250 dollars. The payment was processed successfully."
+  }
+]

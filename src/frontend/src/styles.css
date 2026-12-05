@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --page-bg: #f5f7fb;
+  --surface: #ffffff;
+  --surface-soft: #f8fafc;
+  --border: #dfe6ef;
+  --text: #172033;
+  --text-muted: #64748b;
+  --accent: #0891b2;
+  --accent-text: #ffffff;
+  --danger: #dc2626;
+  --warning: #92400e;
+  --success: #15803d;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page-bg: #020617;
+  --surface: #0f172a;
+  --surface-soft: #1e293b;
+  --border: #334155;
+  --text: #f1f5f9;
+  --text-muted: #94a3b8;
+  --accent: #22d3ee;
+  --accent-text: #082f49;
+  --danger: #f87171;
+  --warning: #fbbf24;
+  --success: #4ade80;
+}
+
+body {
+  margin: 0;
+  background: var(--page-bg);
+  color: var(--text);
+}
+
+.input {
+  @apply w-full rounded-lg px-3 py-2 text-sm outline-none;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+}
+
+:root[data-theme="light"] .bg-slate-950 {
+  background-color: #f5f7fb;
+}
+
+:root[data-theme="light"] .bg-slate-900,
+:root[data-theme="light"] .bg-slate-800 {
+  background-color: var(--surface);
+}
+
+:root[data-theme="light"] .border-slate-800,
+:root[data-theme="light"] .border-slate-700 {
+  border-color: var(--border);
+}
+
+:root[data-theme="light"] .text-slate-100,
+:root[data-theme="light"] .text-slate-300,
+:root[data-theme="light"] .text-slate-400,
+:root[data-theme="light"] .text-slate-500 {
+  color: var(--text-muted);
+}
+
+:root[data-theme="light"] .hover\:bg-slate-800:hover {
+  background-color: #eef2f7;
+}
