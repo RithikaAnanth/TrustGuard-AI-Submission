@@ -1,9 +1,12 @@
 Submission Header: Problem Statement 4 – AI Voice Agent Safety & Invariant Verification
 
 Candidate Name: Rithika Anantharajayan
+
 Institution & Roll Identifier: College of Engineering Guindy, Anna University | 2023103626
-GitHub Repository Link: [YOUR GITHUB URL]
-Target Commit Hash: [FINAL COMMIT HASH]
+
+GitHub Repository Link: [https://github.com/RithikaAnanth/TrustGuard-AI-Submission.git]
+
+Target Commit Hash: [PENDING_FINAL_COMMIT]
 
 # 1. Problem Definition
 
