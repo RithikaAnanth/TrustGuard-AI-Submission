@@ -6,7 +6,7 @@ Institution & Roll Identifier: College of Engineering Guindy, Anna University | 
 
 GitHub Repository Link: [https://github.com/RithikaAnanth/TrustGuard-AI-Submission.git]
 
-Target Commit Hash: [PENDING_FINAL_COMMIT]
+Target Commit Hash: [654d9ff6ad755e8718598c0dd8b2d46b01e921b7]
 
 # 1. Problem Definition
 
